@@ -1,4 +1,4 @@
-# Notch Bar
+# DynamicIsland
 
 **Native macOS Dynamic Island / notch bar utility built with Swift 6 and Swift Package Manager.**
 
