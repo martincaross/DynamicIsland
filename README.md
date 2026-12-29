@@ -2,7 +2,7 @@
 
 **Native macOS Dynamic Island / notch bar utility built with Swift 6 and Swift Package Manager.**
 
-*(Private repository. Build artifacts under `.build/` and compiled `*.app/` bundles are excluded from version control.)*
+*(Build artifacts under `.build/` and compiled `*.app/` bundles are excluded from version control.)*
 
 ---
 
